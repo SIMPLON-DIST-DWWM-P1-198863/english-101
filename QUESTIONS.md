@@ -5,7 +5,7 @@
 **1. D'après l'article, quel langage est utilisé à la fois pour le front end (React) et le back end (Node.js / Express) ?**
 
 - [ ] a) Python
-- [ ] b) JavaScript
+- [X] b) JavaScript
 - [ ] c) PHP
 - [ ] d) Java
 
@@ -13,11 +13,15 @@
 
 - [ ] a) MongoDB
 - [ ] b) MySQL
-- [ ] c) PostgreSQL
+- [X] c) PostgreSQL
 - [ ] d) SQLite
 
 ## Open questions (in English)
 
 **1. What is a full-stack developer, according to the article?**
 
+his said "A full-stack developer works on both sides of an application" and "the front end (everything the user can see) and the back end (the server, the database and the logic behind it)" you don't be an expert for everithing but you must understand
+
 **2. What was the most difficult part for Tom, and why?**
+
+For Tom the must difficulte part between the front and back is the authentification learn about password hashing and JSON Web Tokens
