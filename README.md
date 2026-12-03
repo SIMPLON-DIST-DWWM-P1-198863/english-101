@@ -17,3 +17,7 @@ Après avoir lu l'article vous devez répondre à :
 
 - **Durée** : 30 minutes à compter de la distribution du sujet
 - **IA** : interdiction formelle d'utiliser l'IA, Google Translate ou tout autre outil de traduction
+
+## Rendu
+
+Pour le rendu, merci de créer une branche NOM_PRENOM et pusher sur le repo.
